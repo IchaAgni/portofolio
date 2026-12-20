@@ -1,0 +1,1918 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio AI Specialist &amp; Content Creator — Nisa Agni Afifah (@techagniz)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-soft: #f1f5f9;
+      --ink: #0f172a;
+      --ink-muted: #475569;
+      --ink-subtle: #64748b;
+      --border: #e2e8f0;
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --primary-soft: #eff6ff;
+      --accent: #7c3aed;
+      --accent-soft: #f5f3ff;
+      --emerald: #059669;
+      --emerald-soft: #ecfdf5;
+      --radius: 18px;
+      --radius-sm: 12px;
+      --shadow: 0 10px 30px -10px rgba(15, 23, 42, 0.08);
+      --shadow-lg: 0 24px 50px -15px rgba(15, 23, 42, 0.14);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at 12% 8%, rgba(37, 99, 235, 0.08), transparent 32%),
+        radial-gradient(circle at 88% 12%, rgba(124, 58, 237, 0.08), transparent 34%),
+        var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, .font-display {
+      font-family: "Space Grotesk", "Plus Jakarta Sans", sans-serif;
+      letter-spacing: -0.025em;
+      line-height: 1.18;
+    }
+
+    .font-mono {
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Top Nav */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(248, 250, 252, 0.86);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(226, 232, 240, 0.85);
+    }
+
+    .navbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--ink);
+      font-weight: 800;
+      font-size: 16px;
+    }
+
+    .brand-avatar {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      object-fit: cover;
+      background: linear-gradient(135deg, #dbeafe, #ede9fe);
+      border: 2px solid #ffffff;
+      box-shadow: 0 2px 8px rgba(37, 99, 235, 0.18);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--ink-muted);
+      font-size: 14px;
+      font-weight: 600;
+      transition: color 0.18s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 14px;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 0.2s ease;
+      font-family: inherit;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: #ffffff;
+      box-shadow: 0 8px 20px -6px rgba(37, 99, 235, 0.45);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 12px 24px -6px rgba(37, 99, 235, 0.55);
+    }
+
+    .btn-outline {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--border);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 56px 0 40px;
+    }
+
+    .hero-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 28px;
+      padding: 44px;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: 1.35fr 0.9fr;
+      gap: 40px;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-card::after {
+      content: "";
+      position: absolute;
+      right: -80px;
+      top: -80px;
+      width: 280px;
+      height: 280px;
+      background: radial-gradient(circle, rgba(37, 99, 235, 0.12), transparent 70%);
+      pointer-events: none;
+    }
+
+    .target-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--primary-soft);
+      color: var(--primary-dark);
+      border: 1px solid #bfdbfe;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--emerald);
+      box-shadow: 0 0 0 4px rgba(5, 150, 105, 0.18);
+    }
+
+    .hero h1 {
+      font-size: clamp(30px, 4vw, 44px);
+      margin-bottom: 16px;
+      color: var(--ink);
+    }
+
+    .hero h1 span {
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-desc {
+      font-size: 16px;
+      color: var(--ink-muted);
+      margin-bottom: 24px;
+      max-width: 640px;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .social-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+
+    .social-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 14px;
+      border-radius: 10px;
+      background: var(--surface-soft);
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      transition: all 0.18s ease;
+    }
+
+    .social-chip:hover {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      color: var(--primary-dark);
+    }
+
+    .badge-public {
+      background: var(--emerald-soft);
+      color: var(--emerald);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+
+    /* Hero Right Profile Panel */
+    .profile-panel {
+      background: linear-gradient(160deg, #0f172a 0%, #1e293b 55%, #1e1b4b 100%);
+      color: #f8fafc;
+      border-radius: 22px;
+      padding: 28px;
+      position: relative;
+      z-index: 1;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .profile-top {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+
+    .profile-mascot {
+      width: 76px;
+      height: 76px;
+      border-radius: 20px;
+      background: linear-gradient(135deg, #e0e7ff, #fae8ff);
+      padding: 4px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+
+    .profile-name {
+      font-size: 20px;
+      font-weight: 800;
+      margin-bottom: 2px;
+    }
+
+    .profile-role {
+      font-size: 13px;
+      color: #94a3b8;
+    }
+
+    .profile-stats {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .stat-box {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 14px;
+      padding: 14px;
+    }
+
+    .stat-value {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 24px;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.1;
+    }
+
+    .stat-label {
+      font-size: 12px;
+      color: #cbd5e1;
+      margin-top: 4px;
+    }
+
+    .profile-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .profile-tag {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(59, 130, 246, 0.2);
+      color: #bfdbfe;
+      border: 1px solid rgba(96, 165, 250, 0.25);
+    }
+
+    /* Section Headings */
+    section {
+      padding: 44px 0;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 28px;
+      flex-wrap: wrap;
+    }
+
+    .section-eyebrow {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--primary);
+      margin-bottom: 6px;
+    }
+
+    .section-title {
+      font-size: clamp(24px, 3vw, 32px);
+      color: var(--ink);
+    }
+
+    .section-sub {
+      color: var(--ink-muted);
+      max-width: 640px;
+      font-size: 15px;
+      margin-top: 6px;
+    }
+
+    /* Job Fit Grid */
+    .fit-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .fit-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .fit-req {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--emerald);
+      background: var(--emerald-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      align-self: flex-start;
+    }
+
+    .fit-card h3 {
+      font-size: 17px;
+      color: var(--ink);
+    }
+
+    .fit-card p {
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+
+    /* AI Tools & Tech Stack Grid */
+    .tools-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .tool-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      box-shadow: var(--shadow);
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .tool-card:hover {
+      transform: translateY(-2px);
+      border-color: #93c5fd;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .tool-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      border: 1px solid rgba(15, 23, 42, 0.06);
+    }
+
+    .tool-body {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .tool-head {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .tool-name {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .tool-badge {
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--surface-soft);
+      color: var(--ink-muted);
+      border: 1px solid var(--border);
+    }
+
+    .tool-desc {
+      font-size: 13px;
+      color: var(--ink-muted);
+      line-height: 1.5;
+    }
+
+    /* Featured MP4 Videos */
+    .featured-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .featured-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .featured-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .featured-video-box {
+      position: relative;
+      background: #020617;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      aspect-ratio: 9 / 14;
+      overflow: hidden;
+    }
+
+    .featured-video-box video {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      background: #020617;
+      display: block;
+    }
+
+    .video-thumb-wrap {
+      position: relative;
+      aspect-ratio: 9 / 12;
+      background: #0f172a;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .video-thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      transition: transform 0.35s ease;
+    }
+
+    .featured-card:hover .video-thumb-wrap img {
+      transform: scale(1.03);
+    }
+
+    .play-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(15, 23, 42, 0.78) 0%, rgba(15, 23, 42, 0.12) 55%, transparent 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .play-btn-circle {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.95);
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .featured-card:hover .play-btn-circle {
+      transform: scale(1.08);
+      background: #ffffff;
+    }
+
+    .mp4-badge {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      background: rgba(15, 23, 42, 0.85);
+      backdrop-filter: blur(8px);
+      color: #ffffff;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .featured-body {
+      padding: 20px 22px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+    }
+
+    .featured-cat {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .featured-body h3 {
+      font-size: 18px;
+      color: var(--ink);
+    }
+
+    .featured-body p {
+      font-size: 14px;
+      color: var(--ink-muted);
+      flex: 1;
+    }
+
+    .featured-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding-top: 8px;
+    }
+
+    .chip {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--surface-soft);
+      color: var(--ink-muted);
+      border: 1px solid var(--border);
+    }
+
+    /* Filter Bar & Full Gallery */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    .filter-btn {
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink-muted);
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      font-family: inherit;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .filter-btn.active {
+      background: var(--ink);
+      color: #ffffff;
+      border-color: var(--ink);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 16px;
+    }
+
+    .gallery-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .gallery-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow);
+      border-color: #93c5fd;
+    }
+
+    .gallery-thumb {
+      position: relative;
+      aspect-ratio: 9 / 14;
+      background: #e2e8f0;
+      overflow: hidden;
+    }
+
+    .gallery-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+    }
+
+    .gallery-play-tag {
+      position: absolute;
+      bottom: 8px;
+      right: 8px;
+      background: rgba(37, 99, 235, 0.92);
+      color: #ffffff;
+      font-size: 10px;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 999px;
+      letter-spacing: 0.03em;
+    }
+
+    .gallery-info {
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .gallery-cat {
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--primary);
+      letter-spacing: 0.04em;
+    }
+
+    .gallery-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.35;
+    }
+
+    /* Workflow Pipeline */
+    .workflow-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 14px;
+    }
+
+    .step-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 18px;
+      position: relative;
+      box-shadow: var(--shadow);
+    }
+
+    .step-num {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--primary);
+      background: var(--primary-soft);
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 8px;
+      margin-bottom: 12px;
+    }
+
+    .step-card h3 {
+      font-size: 15px;
+      margin-bottom: 8px;
+    }
+
+    .step-card p {
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    /* Value-Add Pitch Section */
+    .pitch-box {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 60%, #1e1b4b 100%);
+      color: #f8fafc;
+      border-radius: 26px;
+      padding: 38px;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .pitch-box .section-eyebrow {
+      color: #60a5fa;
+    }
+
+    .pitch-box .section-title {
+      color: #ffffff;
+    }
+
+    .pitch-box .section-sub {
+      color: #cbd5e1;
+    }
+
+    .pitch-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 24px;
+    }
+
+    .pitch-card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 18px;
+      padding: 22px;
+    }
+
+    .pitch-card h3 {
+      font-size: 17px;
+      color: #ffffff;
+      margin-bottom: 8px;
+    }
+
+    .pitch-card p {
+      font-size: 14px;
+      color: #cbd5e1;
+      margin-bottom: 12px;
+    }
+
+    .pitch-outcome {
+      font-size: 12px;
+      font-weight: 700;
+      color: #6ee7b7;
+    }
+
+    /* Footer / Contact */
+    .contact-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 36px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+      box-shadow: var(--shadow);
+    }
+
+    footer {
+      padding: 28px 0 48px;
+      text-align: center;
+      color: var(--ink-subtle);
+      font-size: 13px;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.78);
+      backdrop-filter: blur(8px);
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-dialog {
+      background: var(--surface);
+      border-radius: 24px;
+      max-width: 940px;
+      width: 100%;
+      max-height: 90vh;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 360px 1fr;
+      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.4);
+      position: relative;
+    }
+
+    .modal-media {
+      background: #020617;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      gap: 10px;
+      max-height: 90vh;
+    }
+
+    .modal-media video,
+    .modal-media img {
+      width: 100%;
+      max-height: 76vh;
+      object-fit: contain;
+      border-radius: 12px;
+      background: #000000;
+      display: block;
+    }
+
+    .modal-media-link {
+      font-size: 12px;
+      color: #93c5fd;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .modal-media-link:hover {
+      text-decoration: underline;
+    }
+
+    .gallery-thumb-tag {
+      position: absolute;
+      bottom: 8px;
+      right: 8px;
+      background: rgba(15, 23, 42, 0.78);
+      color: #e2e8f0;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 999px;
+    }
+
+    .modal-content {
+      padding: 32px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--ink);
+      font-size: 20px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 2;
+    }
+
+    .modal-close:hover {
+      background: var(--ink);
+      color: #ffffff;
+    }
+
+    .detail-block {
+      background: var(--surface-soft);
+      border-radius: 14px;
+      padding: 14px 16px;
+      border: 1px solid var(--border);
+    }
+
+    .detail-label {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
+
+    .detail-text {
+      font-size: 14px;
+      color: var(--ink);
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .hero-card {
+        grid-template-columns: 1fr;
+        padding: 30px;
+      }
+      .fit-grid, .tools-grid, .featured-grid, .pitch-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .workflow-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .nav-links {
+        display: none;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .fit-grid, .tools-grid, .featured-grid, .pitch-grid, .workflow-grid {
+        grid-template-columns: 1fr;
+      }
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .modal-dialog {
+        grid-template-columns: 1fr;
+        max-height: 92vh;
+        overflow-y: auto;
+      }
+      .modal-media {
+        max-height: 46vh;
+      }
+    }
+
+    /* Print / Save to PDF Styles */
+    @media print {
+      body {
+        background: #ffffff !important;
+      }
+      .navbar, .hero-cta, .filter-bar, .modal-backdrop, .play-overlay {
+        display: none !important;
+      }
+      .hero {
+        padding: 12px 0;
+      }
+      section {
+        padding: 18px 0;
+        page-break-inside: avoid;
+      }
+      .hero-card, .fit-card, .featured-card, .gallery-card, .step-card, .contact-card {
+        box-shadow: none !important;
+        break-inside: avoid;
+      }
+      .profile-panel, .pitch-box {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .gallery-grid {
+        grid-template-columns: repeat(5, 1fr) !important;
+        gap: 10px !important;
+      }
+      .featured-grid, .fit-grid, .tools-grid, .pitch-grid {
+        grid-template-columns: repeat(3, 1fr) !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="#top" class="brand">
+        <img src="./assets/mascot/happy.png" alt="Maskot Agni" class="brand-avatar" />
+        <span>Agni <span style="color: var(--primary);">@techagniz</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="#kualifikasi">Kesesuaian Role</a>
+        <a href="#tools">AI Tools</a>
+        <a href="#unggulan">Video Unggulan</a>
+        <a href="#galeri">15 Karya Video</a>
+        <a href="#workflow">AI Workflow</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-card">
+        <div>
+          <div class="target-pill">
+            <span class="pulse-dot"></span>
+            Portofolio AI Specialist • AI Content Creator &amp; Creative Technologist
+          </div>
+          <h1>
+            Mengubah <span>AI & Teknologi</span> Menjadi Konten Video yang Menarik & Berdampak.
+          </h1>
+          <p class="hero-desc">
+            Halo! Saya <strong>Nisa Agni Afifah</strong> (kreator di balik <strong>@techagniz — "Teh Agni Ngomongin Tech"</strong>), spesialis produksi konten berbasis AI yang menggabungkan riset teknologi terbaru, storytelling yang engaging, serta produksi video vertikal terprogram (<em>AI-Assisted Motion & Remotion</em>) untuk membangun pesona digital profesional dan kampanye promosi yang efektif di media sosial.
+          </p>
+          <div class="hero-cta">
+            <a href="#unggulan" class="btn btn-primary">▶ Tonton 6 Video Unggulan (MP4)</a>
+            <a href="#galeri" class="btn btn-outline">Lihat Semua 15 Karya</a>
+          </div>
+          <div class="social-strip">
+            <a class="social-chip" href="https://instagram.com/techagniz" target="_blank" rel="noopener">
+              📸 Instagram: <strong>@techagniz</strong> <span class="badge-public">Aktif & Publik</span>
+            </a>
+            <span class="social-chip">
+              💼 Status: <strong>Siap Full-Time / Freelance</strong>
+            </span>
+          </div>
+        </div>
+
+        <aside class="profile-panel">
+          <div class="profile-top">
+            <img src="./assets/mascot/explain.png" alt="Teh Agni Mascot" class="profile-mascot" />
+            <div>
+              <div class="profile-name">Agni (@techagniz)</div>
+              <div class="profile-role">AI Content Specialist & Creative Technologist</div>
+            </div>
+          </div>
+          <div class="profile-stats">
+            <div class="stat-box">
+              <div class="stat-value">15+</div>
+              <div class="stat-label">Proyek Video Reels AI & Tech</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-value">9:16</div>
+              <div class="stat-label">Optimasi Instagram Reels</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-value">End-to-End</div>
+              <div class="stat-label">Ide, Naskah, VO, Motion & Cover</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-value">Scalable</div>
+              <div class="stat-label">Sistem Produksi Berbasis AI & Kode</div>
+            </div>
+          </div>
+          <div class="profile-tags">
+            <span class="profile-tag">Generative AI</span>
+            <span class="profile-tag">Prompt Engineering</span>
+            <span class="profile-tag">AI Video & Motion</span>
+            <span class="profile-tag">Storytelling</span>
+            <span class="profile-tag">Remotion / React</span>
+            <span class="profile-tag">Audio Sync & TTS</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- CORE COMPETENCIES -->
+    <section id="kualifikasi">
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">Kompetensi Utama</div>
+          <h2 class="section-title">Keunggulan &amp; Nilai yang Saya Bawa sebagai AI Specialist</h2>
+          <p class="section-sub">Ringkasan kemampuan inti di bidang <strong>AI Content Production &amp; Digital Storytelling</strong> yang dibuktikan langsung melalui 15+ proyek video di portofolio ini.</p>
+        </div>
+      </div>
+
+      <div class="fit-grid">
+        <article class="fit-card">
+          <span class="fit-req">✓ Menguasai Berbagai Platform AI</span>
+          <h3>Multi-Platform AI Production Stack</h3>
+          <p>Aktif mengintegrasikan LLM (Gemini, Claude, ChatGPT) untuk riset & skrip, AI Speech & Word-Level Alignment untuk sinkronisasi subtitle, serta AI Coding Agents untuk membangun animasi video secara cepat.</p>
+        </article>
+        <article class="fit-card">
+          <span class="fit-req">✓ Kreatif Ide Konten Promosi AI</span>
+          <h3>Hook Relatable & Visual Berdaya Tarik Tinggi</h3>
+          <p>Mengubah topik kompleks menjadi konten scroll-stopping—seperti membedah <em>algoritma iklan tertarget</em>, <em>mitos teknologi</em>, hingga <em>analogi cinta lewat TypeScript</em> yang mudah dibagikan audiens.</p>
+        </article>
+        <article class="fit-card">
+          <span class="fit-req">✓ Update Teknologi AI Terbaru</span>
+          <h3>Selalu Mengikuti Tren AI Mutakhir</h3>
+          <p>Memproduksi seri khusus tren AI terbaru: <strong>Metadata C2PA</strong> (Content Credentials), <strong>LLM Hallucination</strong>, <strong>Deteksi Foto AI vs Asli</strong>, dan <strong>Real-Time Face Mesh Computer Vision</strong>.</p>
+        </article>
+        <article class="fit-card">
+          <span class="fit-req">✓ Merangkai Narasi Engaging</span>
+          <h3>Storytelling Terstruktur & Retensi Tinggi</h3>
+          <p>Setiap video disusun dengan ritme <em>Hook 3 Detik → Visual Analogi → Solusi → CTA</em>, lengkap dengan <em>dynamic audio ducking</em>, efek suara (SFX), dan subtitle sinkron per-kata.</p>
+        </article>
+        <article class="fit-card">
+          <span class="fit-req">✓ Adaptasi Cepat Kerja Harian</span>
+          <h3>Sistem Template & Workflow Cepat</h3>
+          <p>Membangun pustaka komponen visual (<em>Liquid Glass UI, Fast Reels, Cover Template</em>) sehingga ide kampanye baru bisa dieksekusi menjadi video siap tayang dalam waktu jauh lebih singkat.</p>
+        </article>
+        <article class="fit-card">
+          <span class="fit-req">✓ Pesona Digital Profesional</span>
+          <h3>Identitas Brand Sosmed yang Konsisten</h3>
+          <p>Membangun persona digital <strong>@techagniz</strong> lengkap dengan maskot, palet warna khas, dan gaya thumbnail seragam yang rapi untuk feed Instagram Reels yang aktif dan publik.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- AI TOOLS & TECH STACK -->
+    <section id="tools">
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">AI Tools & Ekosistem Produksi</div>
+          <h2 class="section-title">Tools & Platform AI yang Aktif Digunakan</h2>
+          <p class="section-sub">Kombinasi platform AI generatif, audio/subtitle sync, dan teknologi produksi video modern yang saya pakai sehari-hari dalam seluruh proyek di portofolio ini.</p>
+        </div>
+      </div>
+
+      <div class="tools-grid">
+        <!-- Google Gemini -->
+        <article class="tool-card">
+          <div class="tool-icon" style="background: linear-gradient(135deg, #eff6ff, #ede9fe);">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+              <defs>
+                <linearGradient id="gemGrad" x1="2" y1="2" x2="22" y2="22" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#2563EB"/>
+                  <stop offset="1" stop-color="#7C3AED"/>
+                </linearGradient>
+              </defs>
+              <path d="M12 2C12 7.52 16.48 12 22 12C16.48 12 12 16.48 12 22C12 16.48 7.52 12 2 12C7.52 12 12 7.52 12 2Z" fill="url(#gemGrad)"/>
+            </svg>
+          </div>
+          <div class="tool-body">
+            <div class="tool-head">
+              <span class="tool-name">Google Gemini</span>
+              <span class="tool-badge">LLM & Agent</span>
+            </div>
+            <p class="tool-desc">Riset tren teknologi terbaru, ideasi hook viral, prompt engineering, serta AI coding agent untuk merakit animasi video.</p>
+          </div>
+        </article>
+
+        <!-- Claude AI -->
+        <article class="tool-card">
+          <div class="tool-icon" style="background: #fff7ed;">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#EA580C" stroke-width="2.1" stroke-linecap="round">
+              <line x1="12" y1="2.5" x2="12" y2="21.5"/>
+              <line x1="2.5" y1="12" x2="21.5" y2="12"/>
+              <line x1="5.2" y1="5.2" x2="18.8" y2="18.8"/>
+              <line x1="18.8" y1="5.2" x2="5.2" y2="18.8"/>
+              <circle cx="12" cy="12" r="2.2" fill="#EA580C" stroke="none"/>
+            </svg>
+          </div>
+          <div class="tool-body">
+            <div class="tool-head">
+              <span class="tool-name">Claude AI</span>
+              <span class="tool-badge">Storytelling</span>
+            </div>
+            <p class="tool-desc">Merangkai naskah storytelling yang natural & engaging, strukturisasi analogi teknis, serta pengembangan komponen animasi.</p>
+          </div>
+        </article>
+
+        <!-- ChatGPT / OpenAI -->
+        <article class="tool-card">
+          <div class="tool-icon" style="background: #ecfdf5;">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3a4.5 4.5 0 0 1 4.1 2.6A4.5 4.5 0 0 1 19.5 12a4.5 4.5 0 0 1-2.6 4.1A4.5 4.5 0 0 1 12 21a4.5 4.5 0 0 1-4.1-2.6A4.5 4.5 0 0 1 4.5 12a4.5 4.5 0 0 1 2.6-4.1A4.5 4.5 0 0 1 12 3Z"/>
+              <circle cx="12" cy="12" r="2.5"/>
+            </svg>
+          </div>
+          <div class="tool-body">
+            <div class="tool-head">
+              <span class="tool-name">ChatGPT / OpenAI</span>
+              <span class="tool-badge">Ideasi & Copy</span>
+            </div>
+            <p class="tool-desc">Brainstorming ide konten promosi, variasi caption & CTA, serta riset cepat sudut pandang audiens media sosial.</p>
+          </div>
+        </article>
+
+        <!-- Remotion -->
+        <article class="tool-card">
+          <div class="tool-icon" style="background: #eff6ff;">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+              <rect x="2.5" y="4" width="19" height="16" rx="4" fill="#2563EB"/>
+              <path d="M10 8.5L16 12L10 15.5V8.5Z" fill="#FFFFFF"/>
+            </svg>
+          </div>
+          <div class="tool-body">
+            <div class="tool-head">
+              <span class="tool-name">Remotion</span>
+              <span class="tool-badge">Video Engine</span>
+            </div>
+            <p class="tool-desc">Produksi video vertikal 1080×1920 secara terprogram, kamera virtual <em>Liquid Glass</em>, dan template cover thumbnail otomatis.</p>
+          </div>
+        </article>
+
+        <!-- React & TypeScript -->
+        <article class="tool-card">
+          <div class="tool-icon" style="background: #f0f9ff;">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0284C7" stroke-width="1.7">
+              <circle cx="12" cy="12" r="2" fill="#0284C7"/>
+              <ellipse cx="12" cy="12" rx="9.5" ry="3.8"/>
+              <ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(60 12 12)"/>
+              <ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(120 12 12)"/>
+            </svg>
+          </div>
+          <div class="tool-body">
+            <div class="tool-head">
+              <span class="tool-name">React & TypeScript</span>
+              <span class="tool-badge">Motion System</span>
+            </div>
+            <p class="tool-desc">Membangun pustaka komponen visual reusable (UI mockup, grafik, maskot) sehingga produksi konten harian lebih cepat & konsisten.</p>
+          </div>
+        </article>
+
+        <!-- AI Audio & Whisper Sync -->
+        <article class="tool-card">
+          <div class="tool-icon" style="background: #f5f3ff;">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2.2" stroke-linecap="round">
+              <line x1="4" y1="10" x2="4" y2="14"/>
+              <line x1="8" y1="6.5" x2="8" y2="17.5"/>
+              <line x1="12" y1="3.5" x2="12" y2="20.5"/>
+              <line x1="16" y1="7" x2="16" y2="17"/>
+              <line x1="20" y1="10" x2="20" y2="14"/>
+            </svg>
+          </div>
+          <div class="tool-body">
+            <div class="tool-head">
+              <span class="tool-name">AI Speech & Word-Sync</span>
+              <span class="tool-badge">Audio & Caption</span>
+            </div>
+            <p class="tool-desc">Ekstraksi timestamp subtitle per-kata (Whisper/JSON), mastering voiceover, sound effects (SFX), dan <em>dynamic audio ducking</em>.</p>
+          </div>
+        </article>
+
+        <!-- Generative AI Image -->
+        <article class="tool-card">
+          <div class="tool-icon" style="background: #fdf2f8;">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#DB2777" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="5" width="14" height="14" rx="3"/>
+              <circle cx="8" cy="10" r="1.5" fill="#DB2777" stroke="none"/>
+              <path d="M3 16l4-4 3.5 3.5 2.5-2.5 4 4"/>
+              <path d="M19.5 3.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7.7-1.8Z" fill="#DB2777" stroke="none"/>
+            </svg>
+          </div>
+          <div class="tool-body">
+            <div class="tool-head">
+              <span class="tool-name">Generative AI Visuals</span>
+              <span class="tool-badge">Image & Maskot</span>
+            </div>
+            <p class="tool-desc">Eksplorasi aset gambar AI, karakter maskot ekspresif, serta perbandingan visual autentik vs generatif untuk konten edukasi & promosi.</p>
+          </div>
+        </article>
+
+        <!-- FFmpeg & Render Pipeline -->
+        <article class="tool-card">
+          <div class="tool-icon" style="background: #f0fdf4;">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="16" rx="2.5"/>
+              <line x1="7.5" y1="4" x2="7.5" y2="20"/>
+              <line x1="16.5" y1="4" x2="16.5" y2="20"/>
+              <line x1="3" y1="9" x2="7.5" y2="9"/>
+              <line x1="3" y1="15" x2="7.5" y2="15"/>
+              <line x1="16.5" y1="9" x2="21" y2="9"/>
+              <line x1="16.5" y1="15" x2="21" y2="15"/>
+              <path d="M10.5 9.5l4 2.5-4 2.5v-5z" fill="#16A34A" stroke="none"/>
+            </svg>
+          </div>
+          <div class="tool-body">
+            <div class="tool-head">
+              <span class="tool-name">FFmpeg & Media Pipeline</span>
+              <span class="tool-badge">Rendering</span>
+            </div>
+            <p class="tool-desc">Encoding H.264/AAC berkualitas tinggi (1080×1920 30fps), optimasi bitrate & kompresi agar video tetap tajam saat diunggah.</p>
+          </div>
+        </article>
+
+        <!-- Instagram Reels -->
+        <article class="tool-card">
+          <div class="tool-icon" style="background: linear-gradient(135deg, #fff1f2, #fdf4ff);">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+              <defs>
+                <linearGradient id="igGrad" x1="3" y1="21" x2="21" y2="3" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#F59E0B"/>
+                  <stop offset="0.5" stop-color="#EC4899"/>
+                  <stop offset="1" stop-color="#7C3AED"/>
+                </linearGradient>
+              </defs>
+              <rect x="3" y="3" width="18" height="18" rx="5" stroke="url(#igGrad)" stroke-width="2.2"/>
+              <circle cx="12" cy="12" r="4" stroke="url(#igGrad)" stroke-width="2.2"/>
+              <circle cx="17.2" cy="6.8" r="1.2" fill="url(#igGrad)"/>
+            </svg>
+          </div>
+          <div class="tool-body">
+            <div class="tool-head">
+              <span class="tool-name">Instagram Reels</span>
+              <span class="tool-badge">Distribusi</span>
+            </div>
+            <p class="tool-desc">Optimasi <em>safe-zone</em> 9:16, pacing retensi 3 detik pertama, dan konsistensi feed branding melalui akun publik <strong>@techagniz</strong>.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- FEATURED PLAYABLE VIDEOS -->
+    <section id="unggulan">
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">Showcase Interaktif</div>
+          <h2 class="section-title">6 Karya Video Unggulan (Siap Putar Langsung)</h2>
+          <p class="section-sub">Klik langsung tombol Play di dalam kartu untuk memutar video hasil render penuh (MP4 1080×1920, 30fps) — termasuk 3 seri khusus AI terbaru, lengkap dengan narasi suara dan animasi.</p>
+        </div>
+      </div>
+
+      <div class="featured-grid" id="featuredGrid"></div>
+    </section>
+
+    <!-- ALL 15 WORKS GALLERY -->
+    <section id="galeri">
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">Arsip Portofolio Lengkap</div>
+          <h2 class="section-title">15 Proyek Video Reels & Desain Thumbnail</h2>
+          <p class="section-sub">Filter berdasarkan kategori untuk melihat cakupan kemampuan riset AI, narasi pemasaran digital, storytelling, hingga visualisasi teknis. Klik karya mana saja untuk detail lengkap.</p>
+        </div>
+      </div>
+
+      <div class="filter-bar" id="filterBar">
+        <button class="filter-btn active" data-cat="all">Semua Karya (15)</button>
+        <button class="filter-btn" data-cat="ai">AI & Machine Learning (5)</button>
+        <button class="filter-btn" data-cat="marketing">Algoritma & Digital Marketing (3)</button>
+        <button class="filter-btn" data-cat="storytelling">Storytelling & Branding (2)</button>
+        <button class="filter-btn" data-cat="tech">Tech & Cybersecurity (5)</button>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </section>
+
+    <!-- AI WORKFLOW -->
+    <section id="workflow">
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">Metodologi Produksi</div>
+          <h2 class="section-title">Alur Kerja Produksi Konten Berbasis AI</h2>
+          <p class="section-sub">Bagaimana saya mengadaptasikan AI tools secara praktis ke dalam alur kerja harian agar output tetap cepat, akurat, dan konsisten kualitasnya.</p>
+        </div>
+      </div>
+
+      <div class="workflow-grid">
+        <div class="step-card">
+          <span class="step-num">01 / RISET</span>
+          <h3>Riset Tren & Hook</h3>
+          <p>Memantau perkembangan AI terbaru & menyusun angle hook 3 detik pertama yang memicu rasa penasaran audiens media sosial.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">02 / NARASI</span>
+          <h3>Scriptwriting AI-Assisted</h3>
+          <p>Merangkai naskah padat 45–85 detik dengan analogi sederhana menggunakan LLM, lalu diedit manual agar terasa natural & humanis.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">03 / AUDIO</span>
+          <h3>Voiceover & Word-Sync</h3>
+          <p>Mastering audio narasi, ekstraksi timestamp per-kata (JSON), penambahan BGM dengan <em>audio ducking</em> otomatis dan SFX.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">04 / VISUAL</span>
+          <h3>Programmatic Motion</h3>
+          <p>Membangun animasi <em>Liquid Glass</em>, kamera virtual, dan ilustrasi interaktif menggunakan Remotion + React dengan bantuan AI Agent.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">05 / SOSMED</span>
+          <h3>Thumbnail & Publikasi</h3>
+          <p>Merender cover thumbnail berdaya klik tinggi dengan identitas visual seragam, siap diunggah ke Instagram Reels.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- VALUE-ADD PITCH -->
+    <section id="ide-konten">
+      <div class="pitch-box">
+        <div class="section-eyebrow">Konsep Kolaborasi</div>
+        <h2 class="section-title">3 Konsep Konten AI yang Siap Saya Eksekusi untuk Brand &amp; Bisnis</h2>
+        <p class="section-sub">Sebagai gambaran bagaimana gaya produksi di portofolio ini dapat langsung diadaptasi untuk kebutuhan promosi, edukasi produk, dan branding digital:</p>
+
+        <div class="pitch-grid">
+          <div class="pitch-card">
+            <h3>1. Promosi Produk Berbasis Storytelling Visual</h3>
+            <p>Mengubah fitur produk/layanan menjadi video pendek 45–60 detik dengan hook masalah sehari-hari, visual animasi modern, dan CTA yang halus namun persuasif.</p>
+            <div class="pitch-outcome">→ Target: Meningkatkan awareness & konversi organik</div>
+          </div>
+          <div class="pitch-card">
+            <h3>2. Seri Edukasi & Trend-Jacking AI</h3>
+            <p>Memanfaatkan berita & tools AI terbaru yang sedang ramai dibicarakan untuk membangun otoritas brand sebagai bisnis yang inovatif dan melek teknologi.</p>
+            <div class="pitch-outcome">→ Target: Membangun pesona digital profesional & shareability</div>
+          </div>
+          <div class="pitch-card">
+            <h3>3. Sistem Produksi Konten Skalabel</h3>
+            <p>Menerapkan template visual terstandarisasi dan AI workflow agar tim dapat memproduksi variasi konten promosi (A/B testing hook & thumbnail) dengan jauh lebih efisien.</p>
+            <div class="pitch-outcome">→ Target: Produksi harian lebih cepat & konsisten</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="kontak">
+      <div class="contact-card">
+        <div>
+          <div class="section-eyebrow">Siap Berkolaborasi</div>
+          <h2 class="section-title" style="margin-bottom: 6px;">Tertarik Berkolaborasi atau Mendiskusikan Posisi AI Specialist?</h2>
+          <p style="color: var(--ink-muted); font-size: 15px;">
+            Tersedia untuk <strong>Full-Time, Kontrak, maupun Freelance</strong>. Akun Instagram aktif &amp; terbuka (publik) untuk ditinjau langsung kapan saja.
+          </p>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+          <a href="https://instagram.com/techagniz" target="_blank" rel="noopener" class="btn btn-primary">📸 Instagram @techagniz</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      Portofolio <strong>AI Specialist &amp; AI Content Creator</strong> • Karya oleh <strong>Nisa Agni Afifah (@techagniz)</strong>
+    </div>
+  </footer>
+
+  <!-- INTERACTIVE MODAL -->
+  <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button class="modal-close" id="modalClose" aria-label="Tutup">×</button>
+      <div class="modal-media" id="modalMedia"></div>
+      <div class="modal-content">
+        <div>
+          <div class="featured-cat" id="modalCat"></div>
+          <h2 id="modalTitle" style="font-size: 24px; margin-top: 4px;"></h2>
+        </div>
+        <p id="modalDesc" style="color: var(--ink-muted); font-size: 15px;"></p>
+
+        <div class="detail-block">
+          <div class="detail-label">Hook & Pendekatan Narasi</div>
+          <div class="detail-text" id="modalHook"></div>
+        </div>
+
+        <div class="detail-block">
+          <div class="detail-label">AI Tools & Teknik Produksi</div>
+          <div class="detail-text" id="modalTech"></div>
+        </div>
+
+        <div class="detail-block">
+          <div class="detail-label">Relevansi untuk Konten Promosi & Branding</div>
+          <div class="detail-text" id="modalRelevance"></div>
+        </div>
+
+        <div class="featured-meta" id="modalTags"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const PROJECTS = [
+      {
+        id: "ai-detect",
+        title: "Cara Membedakan Foto Asli vs Foto Buatan AI",
+        category: "ai",
+        categoryLabel: "AI & Machine Learning",
+        featured: true,
+        video: "./assets/videos/ai-detect-glass.mp4",
+        thumb: "./assets/thumbs/ai-detect-thumbnail.png",
+        desc: "Panduan visual cepat mengenali artefak dan pola gambar hasil Generative AI dibandingkan fotografi asli, dikemas dalam gaya Liquid Glass yang modern.",
+        hook: "Visual split-comparison langsung antara kamera asli vs ikon robot AI dengan pertanyaan pemicu 'FOTO BUATAN AI?'.",
+        tech: "Remotion Glassmorphism UI, AI-assisted scriptwriting, word-level captioning JSON, integrasi sampel gambar generatif.",
+        relevance: "Menunjukkan literasi kuat terhadap Generative AI visual sekaligus kemampuan mengemas isu AI terkini jadi konten edukatif.",
+        tags: ["MP4 Siap Putar", "Generative AI", "AI Literacy", "Glassmorphism"]
+      },
+      {
+        id: "ai-hallucination",
+        title: "Kenapa AI Bisa Halusinasi & Ngarang Fakta dengan Percaya Diri?",
+        category: "ai",
+        categoryLabel: "AI & Machine Learning",
+        featured: true,
+        video: "./assets/videos/ai-hallucination-liquid.mp4",
+        thumb: "./assets/thumbs/ai-hallucination-thumbnail.png",
+        desc: "Menjelaskan cara kerja probabilitas token pada Large Language Model (LLM) dan alasan mengapa chatbot AI bisa terdengar 100% yakin meski jawabannya keliru.",
+        hook: "Menampilkan grafik kontras 'Keyakinan AI: Tinggi vs Fakta Asli: 0% (Ngarang)' untuk langsung menangkap perhatian pengguna ChatGPT/AI.",
+        tech: "Simulasi chat UI animasi, visualisasi probabilitas token, kamera virtual Liquid Glass dengan word-level subtitle sync.",
+        relevance: "Memahami batasan LLM sehingga mampu melakukan fact-checking dan quality control saat memakai AI untuk pekerjaan harian.",
+        tags: ["MP4 Siap Putar", "LLM", "AI Hallucination", "Liquid Glass"]
+      },
+      {
+        id: "c2pa",
+        title: "Kenapa IG & TikTok Tahu Konten AI Tanpa Watermark? (Metadata C2PA)",
+        category: "ai",
+        categoryLabel: "AI & Machine Learning",
+        featured: true,
+        video: "./assets/videos/c2pa-ai-info.mp4",
+        thumb: "./assets/thumbs/c2pa-thumbnail.png",
+        desc: "Membahas standar industri terbaru C2PA (Content Credentials) yang digunakan platform media sosial untuk melabeli 'AI Info' secara otomatis melalui metadata kriptografis.",
+        hook: "'Tanpa Watermark, tapi tetap kena label AI Info!' — topik super relevan bagi kreator konten & marketer modern.",
+        tech: "Parallax background animasi, visualisasi struktur metadata C2PA, format Fast Reels bertempo cepat.",
+        relevance: "Bukti nyata selalu update terhadap kebijakan platform media sosial (Instagram/TikTok) terkait konten berbasis AI.",
+        tags: ["MP4 Siap Putar", "C2PA", "AI Policy", "Sosmed Update"]
+      },
+      {
+        id: "ts-iman",
+        title: "Beda Iman di TypeScript: Analogi Teknis yang Emosional",
+        category: "storytelling",
+        categoryLabel: "Storytelling & Viral Hook",
+        featured: true,
+        video: "./assets/videos/ts-iman.mp4",
+        thumb: "./assets/thumbs/ts-iman-thumbnail.png",
+        desc: "Video storytelling viral yang menerjemahkan konsep Type Safety di TypeScript menjadi analogi hubungan beda iman—membuktikan kemampuan merangkai narasi menyentuh dari topik teknis.",
+        hook: "Membuka dengan red-squiggle error 'Type ImanB is not assignable to type ImanA', dilanjutkan 3 puncak emosional dengan dynamic audio ducking otomatis.",
+        tech: "Remotion Virtual Camera (pan/zoom kanvas tak terbatas), Liquid Glass UI, AI-assisted script & dynamic BGM ducking curve, word-level subtitle sync.",
+        relevance: "Menunjukkan kemampuan membuat konten soft-selling & brand storytelling yang memicu engagement organik (save & share tinggi).",
+        tags: ["MP4 Siap Putar", "Storytelling", "Audio Ducking", "Liquid Glass"]
+      },
+      {
+        id: "store-algo",
+        title: "Baru Kepikiran Barang, Kok Iklannya Langsung Muncul?",
+        category: "marketing",
+        categoryLabel: "Algoritma & Digital Marketing",
+        featured: true,
+        video: "./assets/videos/store-algo-liquid.mp4",
+        thumb: "./assets/thumbs/store-algo-thumbnail.png",
+        desc: "Bedah mendalam tentang bagaimana algoritma iklan digital, dwell-time tracking, cross-app device graph, dan frequency illusion bekerja di balik layar e-commerce & media sosial.",
+        hook: "Memvalidasi pengalaman sehari-hari audiens ('Baru kepikiran beli sepatu, iklannya langsung muncul di IG') lalu membongkar mekanisme datanya secara visual.",
+        tech: "Endless world-plane camera motion, ilustrasi produk & UI e-commerce kustom, narasi VO tersinkronisasi per-kata, parallax backdrop.",
+        relevance: "Sangat relevan dengan dunia digital marketing & konten promosi—memahami psikologi audiens sekaligus cara kerja algoritma distribusi konten.",
+        tags: ["MP4 Siap Putar", "Digital Marketing", "Algoritma Iklan", "Visual Explainer"]
+      },
+      {
+        id: "http-protocol",
+        title: "Klik Bayar 2x Bisa Dobel Transaksi? Bedah HTTP GET vs POST",
+        category: "tech",
+        categoryLabel: "Tech & Fintech Explainer",
+        featured: true,
+        video: "./assets/videos/http-protocol-liquid.mp4",
+        thumb: "./assets/thumbs/http-protocol-thumbnail.png",
+        desc: "Visualisasi interaktif tentang perbedaan metode HTTP GET dan POST dalam transaksi pembayaran digital, serta mengapa klik ganda bisa menyebabkan tagihan ganda tanpa idempotency.",
+        hook: "Simulasi checkout Rp 250.000 dengan peringatan '2x Request Terkirim!' langsung di detik pertama untuk memicu rasa penasaran.",
+        tech: "Komponen Liquid Glass interaktif, animasi alur request-response client/server, sound design taktil, dan tipografi editorial.",
+        relevance: "Membuktikan kemampuan menjelaskan fitur produk digital/teknologi rumit secara jernih dan meyakinkan bagi audiens awam.",
+        tags: ["MP4 Siap Putar", "Fintech UX", "Motion Design", "Liquid UI"]
+      },
+      {
+        id: "face-tracking",
+        title: "Cara Kerja Filter Wajah AI & Face Mesh Real-Time",
+        category: "ai",
+        categoryLabel: "AI & Machine Learning",
+        featured: false,
+        thumb: "./assets/thumbs/face-tracking-thumbnail.png",
+        desc: "Membedah teknologi Computer Vision di balik filter Instagram/TikTok yang memetakan ratusan titik koordinat wajah secara real-time di smartphone.",
+        hook: "Visual mockup HP menampilkan Face Mesh overlay real-time yang langsung dikenali pengguna media sosial.",
+        tech: "Animasi titik landmark wajah prosedural, data piksel kustom, dan transisi Liquid Lens.",
+        relevance: "Relevan untuk eksplorasi konten kreatif berbasis filter AR/AI yang sedang tren di TikTok & Instagram.",
+        tags: ["Computer Vision", "AR Filter", "Face Mesh"]
+      },
+      {
+        id: "autocorrect",
+        title: "Kenapa Autocorrect Sering Salah Tebak Kata? ('Makan' → 'Makam')",
+        category: "ai",
+        categoryLabel: "AI & Machine Learning",
+        featured: false,
+        thumb: "./assets/thumbs/autocorrect-thumbnail.png",
+        desc: "Mengupas Natural Language Processing (NLP), jarak karakter (Edit Distance), dan model bahasa prediktif di balik keyboard smartphone.",
+        hook: "Contoh typo lucu di chat grup ('Maksudnya makan → jadi makam!') yang sangat relatable dan memicu komentar audiens.",
+        tech: "Animasi mini-keyboard interaktif, efek suara ketikan tersinkronisasi, dan format Fast Reels bertempo cepat.",
+        relevance: "Contoh kuat bagaimana menyisipkan humor ringan ke dalam edukasi teknologi untuk meningkatkan komentar & interaksi.",
+        tags: ["NLP", "Fast Reels", "Relatable Hook"]
+      },
+      {
+        id: "gojek-geohash",
+        title: "Cara Gojek Cari Driver Terdekat dalam 2 Detik (Algoritma Geohash)",
+        category: "marketing",
+        categoryLabel: "Algoritma & Sistem Digital",
+        featured: false,
+        thumb: "./assets/thumbs/gojek-geohash-thumbnail.png",
+        desc: "Menjelaskan bagaimana sistem peta membagi kota menjadi grid Geohash agar aplikasi hanya perlu mengecek 9 kotak terdekat, bukan jutaan koordinat GPS.",
+        hook: "'2 Detik Ketemu! Nggak Cek Jutaan GPS Satu-Satu' dengan visual peta grid kota dan maskot ojol kustom.",
+        tech: "Animasi grid peta spasial, komponen maskot kustom (OjolMascot), dan narasi edukatif berirama cepat.",
+        relevance: "Cocok untuk konten studi kasus bisnis/produk teknologi lokal yang populer di kalangan profesional muda Indonesia.",
+        tags: ["Studi Kasus Lokal", "Geohash", "System Design"]
+      },
+      {
+        id: "agni-video2",
+        title: "HP Nggak Nyadap Mic! Ini Cara Kerja Iklan Tertarget",
+        category: "marketing",
+        categoryLabel: "Algoritma & Digital Marketing",
+        featured: false,
+        thumb: "./assets/thumbs/agni-video2-thumbnail.png",
+        desc: "Membongkar mitos bahwa HP menyadap mikrofon pengguna, lalu menjelaskan peran cookies, data lokasi, dan prediksi perilaku dalam ekosistem periklanan digital.",
+        hook: "Mockup postingan bersponsor 'toko.sepatu.id' dengan badge 'Mic Nggak Aktif! Prediksi Data ✓'.",
+        tech: "Multi-scene transitions, ikonografi data tracking, mastered voiceover audio.",
+        relevance: "Memperlihatkan pemahaman kuat tentang ekosistem iklan berbayar (Meta/IG Ads) dan perilaku konsumen digital.",
+        tags: ["Digital Ads", "Data Privacy", "IG Reels"]
+      },
+      {
+        id: "agni-intro",
+        title: "Perkenalan Brand @techagniz — Teh Agni Ngomongin Tech",
+        category: "storytelling",
+        categoryLabel: "Personal Branding & Persona Digital",
+        featured: false,
+        thumb: "./assets/thumbs/agni-intro-thumbnail.png",
+        desc: "Video pengenalan identitas digital @techagniz yang memadukan maskot karakter animasi berjalan, narasi hangat, dan positioning sebagai kreator edukasi teknologi visual.",
+        hook: "'Konsep berat jadi simpel — Belajar lewat animasi kode!' dengan karakter maskot ekspresif.",
+        tech: "Animasi pose maskot dinamis (thinking, waving, explaining, cheering), progress bar Reels, transisi slide.",
+        relevance: "Bukti kemampuan membangun pesona digital (digital persona) yang profesional, ramah, dan mudah diingat di media sosial.",
+        tags: ["Personal Branding", "Maskot Animasi", "Digital Persona"]
+      },
+      {
+        id: "evil-twin",
+        title: "Bahaya Wi-Fi Publik & Serangan Evil Twin Auto-Connect",
+        category: "tech",
+        categoryLabel: "Tech & Cybersecurity",
+        featured: false,
+        thumb: "./assets/thumbs/evil-twin-thumbnail.png",
+        desc: "Edukasi keamanan siber tentang bagaimana penyerang meniru nama Wi-Fi gratis agar ponsel korban terhubung otomatis tanpa disadari.",
+        hook: "Peringatan visual mencolok 'Auto-Connect Tanpa Disentuh!' untuk menarik perhatian pengguna kafe & ruang publik.",
+        tech: "Format Fast Reels berenergi tinggi, animasi sinyal Wi-Fi, SFX peringatan terukur.",
+        relevance: "Konten tips praktis berdaya simpan (saveable content) yang efektif meningkatkan jangkauan akun bisnis.",
+        tags: ["Cybersecurity", "Tips Praktis", "Saveable Content"]
+      },
+      {
+        id: "wa-e2ee",
+        title: "Cara Kerja End-to-End Encryption di WhatsApp",
+        category: "tech",
+        categoryLabel: "Tech & Cybersecurity",
+        featured: false,
+        thumb: "./assets/thumbs/wa-e2ee-thumbnail.png",
+        desc: "Visualisasi mekanisme kunci publik & privat (kriptografi) yang menjaga pesan WhatsApp tetap aman bahkan dari server penyedia layanan.",
+        hook: "Mockup chat WhatsApp dengan animasi kunci emas (Golden Key) yang mengubah teks biasa menjadi sandi terenkripsi.",
+        tech: "UI mockup ponsel kustom, animasi enkripsi-dekripsi real-time, subtitle sinkron per-kata.",
+        relevance: "Menunjukkan ketelitian dalam menerjemahkan keamanan data dan privasi menjadi visual yang mudah dipahami.",
+        tags: ["Enkripsi", "WhatsApp", "Visual Storytelling"]
+      },
+      {
+        id: "wa-blur",
+        title: "Kenapa Foto HD Jadi Blur Saat Dikirim Lewat WhatsApp?",
+        category: "tech",
+        categoryLabel: "Tech & Media Engineering",
+        featured: false,
+        thumb: "./assets/thumbs/wa-blur-thumbnail.png",
+        desc: "Menjelaskan algoritma kompresi gambar dan pengurangan resolusi otomatis pada aplikasi chat, beserta tips menjaga kualitas visual tetap tajam.",
+        hook: "Perbandingan langsung 'ASLI • HD vs DI WA • BLUR' yang langsung relevan dengan keluhan pengguna sehari-hari.",
+        tech: "Efek perbandingan visual sebelum-sesudah, pacing cepat khas short-form video.",
+        relevance: "Pemahaman teknis terhadap kualitas media, kompresi, dan standar aset visual untuk distribusi lintas platform.",
+        tags: ["Media Quality", "Kompresi Gambar", "Tips Cepat"]
+      },
+      {
+        id: "battery-myth",
+        title: "Mitos atau Fakta: Cas HP Semalaman Bikin Baterai Rusak?",
+        category: "tech",
+        categoryLabel: "Tech Fact-Checking",
+        featured: false,
+        thumb: "./assets/thumbs/battery-myth-thumbnail.png",
+        desc: "Konten fact-checking seputar teknologi charging modern dan cara kerja IC pintar (auto cut-off) pada smartphone masa kini.",
+        hook: "Format kuis interaktif 'MITOS ATAU FAKTA?' yang memicu audiens menebak di kolom komentar.",
+        tech: "Animasi indikator baterai & suhu, Liquid Glass cards, narasi berbasis fakta teknis.",
+        relevance: "Format Mitos vs Fakta sangat efektif untuk kampanye edukasi produk dan meningkatkan rasio komentar di Reels/TikTok.",
+        tags: ["Mitos vs Fakta", "Engagement Hook", "Liquid UI"]
+      }
+    ];
+
+    const featuredGrid = document.getElementById("featuredGrid");
+    const galleryGrid = document.getElementById("galleryGrid");
+    const filterBar = document.getElementById("filterBar");
+    const modalBackdrop = document.getElementById("modalBackdrop");
+    const modalClose = document.getElementById("modalClose");
+    const modalMedia = document.getElementById("modalMedia");
+
+    function renderFeatured() {
+      const featured = PROJECTS.filter((p) => p.featured);
+      featuredGrid.innerHTML = featured
+        .map(
+          (p) => `
+          <article class="featured-card">
+            <div class="featured-video-box">
+              <video
+                src="${p.video}"
+                poster="${p.thumb}"
+                controls
+                playsinline
+                preload="metadata"
+              ></video>
+              <span class="mp4-badge" style="pointer-events: none;">▶ MP4 • 1080×1920</span>
+            </div>
+            <div class="featured-body">
+              <div class="featured-cat">${p.categoryLabel}</div>
+              <h3>${p.title}</h3>
+              <p>${p.desc}</p>
+              <div class="featured-meta">
+                ${p.tags.map((t) => `<span class="chip">${t}</span>`).join("")}
+              </div>
+              <div style="margin-top: 8px; display: flex; gap: 8px;">
+                <button class="btn btn-outline" style="flex: 1;" onclick="openModal('${p.id}')">
+                  🔍 Detail & Layar Besar
+                </button>
+                <a class="btn btn-outline" href="${p.video}" target="_blank" title="Buka file MP4 langsung">
+                  ↗
+                </a>
+              </div>
+            </div>
+          </article>
+        `
+        )
+        .join("");
+    }
+
+    function renderGallery(filter = "all") {
+      const items = filter === "all" ? PROJECTS : PROJECTS.filter((p) => p.category === filter);
+      galleryGrid.innerHTML = items
+        .map(
+          (p) => `
+          <article class="gallery-card" onclick="openModal('${p.id}')">
+            <div class="gallery-thumb">
+              <img src="${p.thumb}" alt="${p.title}" loading="lazy" />
+              ${p.video ? `<span class="gallery-play-tag">▶ Video MP4</span>` : `<span class="gallery-thumb-tag">Thumbnail</span>`}
+            </div>
+            <div class="gallery-info">
+              <div class="gallery-cat">${p.categoryLabel}</div>
+              <div class="gallery-title">${p.title}</div>
+            </div>
+          </article>
+        `
+        )
+        .join("");
+    }
+
+    function openModal(id) {
+      const p = PROJECTS.find((item) => item.id === id);
+      if (!p) return;
+
+      // Pause any inline video currently playing on the page
+      document.querySelectorAll(".featured-video-box video").forEach((v) => v.pause());
+
+      modalMedia.innerHTML = "";
+      if (p.video) {
+        const video = document.createElement("video");
+        video.src = p.video;
+        video.poster = p.thumb;
+        video.controls = true;
+        video.playsInline = true;
+        video.preload = "auto";
+        modalMedia.appendChild(video);
+
+        const directLink = document.createElement("a");
+        directLink.href = p.video;
+        directLink.target = "_blank";
+        directLink.className = "modal-media-link";
+        directLink.textContent = "↗ Buka video MP4 di tab baru";
+        modalMedia.appendChild(directLink);
+
+        video.load();
+        const playPromise = video.play();
+        if (playPromise && typeof playPromise.catch === "function") {
+          playPromise.catch(() => {
+            // Browser memblokir autoplay bersuara; user tetap bisa klik tombol play di kontrol video
+          });
+        }
+      } else {
+        const img = document.createElement("img");
+        img.src = p.thumb;
+        img.alt = p.title;
+        modalMedia.appendChild(img);
+
+        const note = document.createElement("div");
+        note.style.cssText = "font-size: 12px; color: #94a3b8; text-align: center;";
+        note.textContent = "Preview thumbnail (komposisi Remotion siap render MP4)";
+        modalMedia.appendChild(note);
+      }
+
+      document.getElementById("modalCat").textContent = p.categoryLabel;
+      document.getElementById("modalTitle").textContent = p.title;
+      document.getElementById("modalDesc").textContent = p.desc;
+      document.getElementById("modalHook").textContent = p.hook;
+      document.getElementById("modalTech").textContent = p.tech;
+      document.getElementById("modalRelevance").textContent = p.relevance;
+      document.getElementById("modalTags").innerHTML = p.tags
+        .map((t) => `<span class="chip">${t}</span>`)
+        .join("");
+
+      modalBackdrop.classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeModal() {
+      modalBackdrop.classList.remove("open");
+      modalMedia.innerHTML = "";
+      document.body.style.overflow = "";
+    }
+
+    modalClose.addEventListener("click", closeModal);
+    modalBackdrop.addEventListener("click", (e) => {
+      if (e.target === modalBackdrop) closeModal();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && modalBackdrop.classList.contains("open")) closeModal();
+    });
+
+    filterBar.addEventListener("click", (e) => {
+      const btn = e.target.closest(".filter-btn");
+      if (!btn) return;
+      filterBar.querySelectorAll(".filter-btn").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderGallery(btn.dataset.cat);
+    });
+
+    renderFeatured();
+    renderGallery("all");
+  </script>
+</body>
+</html>
